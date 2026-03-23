@@ -1,0 +1,7 @@
+transaction id,user id,amount,time,city,device id,ip,user_location,merchant_location,account_balance,merchant_category
+1,1001,500,2026-03-24 01:00:00,Mumbai,D1,192.168.1.1,Mumbai,Mumbai,50000,Groceries
+2,1002,15000,2026-03-24 02:00:00,Delhi,D2,192.168.1.2,Delhi,Chennai,20000,Electronics
+3,1001,25000,2026-03-24 03:00:00,Mumbai,D1,192.168.1.1,Mumbai,Mumbai,30000,Travel
+4,1003,50,2026-03-24 04:00:00,Bangalore,D3,192.168.1.3,Bangalore,Bangalore,1000,Electronics
+5,1002,12000,2026-03-24 05:00:00,Delhi,D4,192.168.1.4,Delhi,Delhi,15000,Entertainment
+6,1004,100000,2026-03-24 06:00:00,Pune,D6,10.0.0.1,Pune,London,110000,Luxury
